@@ -1,4 +1,4 @@
-# Casos de Uso de Cadastro e Login no BookShelfv1
+# Casos de Uso de Cadastro e Login
 
 ### Como se cadastrar no BookShelf?
 1. Acesse o BookShelf através do link informado;
