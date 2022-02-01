@@ -1,4 +1,4 @@
-# Casos de Uso de Cadastro e Login
+# Casos de Uso de Cadastro e Login ![](https://github.com/FelipeMarques06/bookshelf_v1/blob/main/src/assets/imagens/logoBS2.png?raw=true)
 
 ### Como se cadastrar no BookShelf?
 1. Acesse o BookShelf através do link informado;
