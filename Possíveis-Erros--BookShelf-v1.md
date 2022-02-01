@@ -1,4 +1,4 @@
-# Lista de Erros para os Usuários![](https://github.com/victoricoma/bookshelf_v1/blob/main/src/assets/imagens/ShelfBook.png?raw=true)
+# Lista de Erros para os Usuários![](https://github.com/FelipeMarques06/bookshelf_v1/blob/main/src/assets/imagens/logoBS2.png?raw=true)
 
 ### [BK-ER001] E-mail inválido – Login de Usuário
 O erro será exibido caso o Usuário informe um e-mail inválido no momento de fazer login.
