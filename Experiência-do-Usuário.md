@@ -1,4 +1,5 @@
-### Como se cadastrar no BookShelf?
+
+### Como se cadastrar no BookShelf? 
 1. Acesse o BookShelf através do link informado;
 2. Preencha o seu nome;
 3. Insira uma URL de imagem válida para a sua foto de perfil;
