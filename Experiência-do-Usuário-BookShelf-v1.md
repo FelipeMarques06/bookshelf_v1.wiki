@@ -37,7 +37,7 @@
 ### Como navegar no BookShelf? 
 1. Acesse sua BookShelf;
 2. Na lateral esquerda estará disponível uma aba de opções que você poderá navegar;
-3. No Menu Principal estarão disponíveis as Classes Dewey, Feed de Notícias e Especial do Mês.
-4. Em Livros estarão disponíveis uma lista de livros de Artes, Empreendedorismo, Psicologia, Teatro, Tecnologia e Direito.
+3. No Menu Principal estarão disponíveis as Classificação Decimal, Feed de Notícias, Especial do Mês, Dúvidas Frequentes, Possíveis Erros e Críticas Literárias.
+4. Em Livros estarão disponíveis uma lista de livros de Artes, Empreendedorismo, Psicologia, Teatro, Tecnologia, Direito, Sagas Literárias e Sugestões.
 5. Em Biblioteconomia estão disponíveis as Bibliotecas Virtuais, Base de Dados e Regras ABNT.
 
